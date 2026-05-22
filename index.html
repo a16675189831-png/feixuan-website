@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>菲炫电子 - 专业电子产品供应商</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">菲炫电子</div>
+            <ul class="nav-menu">
+                <li><a href="#home">首页</a></li>
+                <li><a href="#products">产品</a></li>
+                <li><a href="#categories">类目</a></li>
+                <li><a href="#about">关于我们</a></li>
+                <li><a href="#contact">联系我们</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 顶部banner -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>菲炫电子技术有限公司</h1>
+            <p>专业电子产品与服务供应商</p>
+            <button class="cta-button">了解更多</button>
+        </div>
+    </header>
+
+    <!-- 产品展示区 -->
+    <section id="products" class="products-section">
+        <div class="container">
+            <h2>我们的产品</h2>
+            <div class="products-grid" id="productsGrid">
+                <!-- 产品卡片会通过 JavaScript 动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 类目展示区 -->
+    <section id="categories" class="categories-section">
+        <div class="container">
+            <h2>产品类目</h2>
+            <div class="categories-grid" id="categoriesGrid">
+                <!-- 类目卡片会通过 JavaScript 动态生成 -->
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我们 -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2>关于我们</h2>
+            <div class="about-content">
+                <p>菲炫电子技术有限公司是一家专业的电子产品供应商，致力于为客户提供高质量的产品和优质的服务。</p>
+                <div class="company-info">
+                    <div class="info-card">
+                        <h3>公司地址</h3>
+                        <p>深圳市龙华区大浪街道，英泰工业区1号楼1802室</p>
+                    </div>
+                    <div class="info-card">
+                        <h3>联系方式</h3>
+                        <p>电话：+86 0755-23765482</p>
+                        <p>传真：0755-23765482</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系我们 -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>联系我们</h2>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">姓名</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">邮箱</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">留言</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">发送</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 菲炫电子技术有限公司。保留所有权利。</p>
+            <p>技术支持：<a href="https://www.yuanpai.cc" target="_blank">元派</a></p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
